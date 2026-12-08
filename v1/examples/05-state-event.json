@@ -1,0 +1,121 @@
+{
+  "about": "Logic on the device decided the thing stopped. It last moved at uptime 7212 (since) and the rule waited 180 seconds before deciding at 7392 (at). The settings carry that rule's hold time.",
+  "request": {
+    "body": {
+      "protocol": 1,
+      "device": "LM-001",
+      "boot": "7f3a9c12",
+      "uptime": 7392,
+      "clock": 1801498025,
+      "firmware": "0.4.0",
+      "health": {
+        "wifi_rssi": -61,
+        "dropped": 0,
+        "reset_reason": "power_on"
+      },
+      "signals": [
+        {
+          "seq": 124,
+          "name": "motion",
+          "kind": "vibration",
+          "unit": "g",
+          "stat": "rms",
+          "every": 1,
+          "start": 7332,
+          "values": [
+            0.012,
+            0.011,
+            0.009,
+            0.012,
+            0.021,
+            0.014,
+            0.016,
+            0.016,
+            0.02,
+            0.013,
+            0.012,
+            0.012,
+            0.012,
+            0.019,
+            0.02,
+            0.012,
+            0.012,
+            0.015,
+            0.016,
+            0.016,
+            0.011,
+            0.008,
+            0.011,
+            0.009,
+            0.015,
+            0.009,
+            0.009,
+            0.016,
+            0.012,
+            0.018,
+            0.014,
+            0.019,
+            0.01,
+            0.015,
+            0.018,
+            0.009,
+            0.02,
+            0.01,
+            0.018,
+            0.021,
+            0.019,
+            0.012,
+            0.009,
+            0.015,
+            0.02,
+            0.012,
+            0.02,
+            0.01,
+            0.02,
+            0.008,
+            0.012,
+            0.02,
+            0.018,
+            0.02,
+            0.019,
+            0.018,
+            0.017,
+            0.01,
+            0.014,
+            0.01
+          ]
+        }
+      ],
+      "events": [
+        {
+          "seq": 125,
+          "type": "state",
+          "at": 7392,
+          "signal": "motion",
+          "rule": "run-stop",
+          "state": "stopped",
+          "since": 7212,
+          "expires_after": 1800
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "protocol": 1,
+      "ack": 125,
+      "time": 1801498026,
+      "settings": {
+        "version": 4,
+        "checkin_every": 60,
+        "rules": {
+          "run-stop": {
+            "hold": 180
+          }
+        }
+      },
+      "update": null
+    }
+  }
+}

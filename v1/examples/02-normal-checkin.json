@@ -1,0 +1,105 @@
+{
+  "about": "One minute of one signal: 60 values, one a second, while the thing is running. The server had stored items up to 60.",
+  "request": {
+    "body": {
+      "protocol": 1,
+      "device": "LM-001",
+      "boot": "7f3a9c12",
+      "uptime": 3612,
+      "clock": 1801494245,
+      "firmware": "0.3.0",
+      "health": {
+        "wifi_rssi": -61,
+        "dropped": 0,
+        "reset_reason": "power_on"
+      },
+      "signals": [
+        {
+          "seq": 61,
+          "name": "motion",
+          "kind": "vibration",
+          "unit": "g",
+          "stat": "rms",
+          "every": 1,
+          "start": 3552,
+          "values": [
+            0.239,
+            0.339,
+            0.327,
+            0.256,
+            0.289,
+            0.283,
+            0.311,
+            0.33,
+            0.233,
+            0.224,
+            0.337,
+            0.281,
+            0.327,
+            0.22,
+            0.282,
+            0.321,
+            0.252,
+            0.352,
+            0.346,
+            0.224,
+            0.224,
+            0.296,
+            0.351,
+            0.273,
+            0.25,
+            0.279,
+            0.224,
+            0.251,
+            0.281,
+            0.289,
+            0.253,
+            0.252,
+            0.251,
+            0.284,
+            0.261,
+            0.223,
+            0.337,
+            0.298,
+            0.31,
+            0.246,
+            0.359,
+            0.34,
+            0.237,
+            0.267,
+            0.321,
+            0.32,
+            0.351,
+            0.279,
+            0.336,
+            0.314,
+            0.262,
+            0.302,
+            0.344,
+            0.338,
+            0.291,
+            0.302,
+            0.225,
+            0.254,
+            0.332,
+            0.278
+          ]
+        }
+      ],
+      "events": []
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "protocol": 1,
+      "ack": 61,
+      "time": 1801494246,
+      "settings": {
+        "version": 3,
+        "checkin_every": 60
+      },
+      "update": null
+    }
+  }
+}

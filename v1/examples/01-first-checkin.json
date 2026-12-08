@@ -1,0 +1,39 @@
+{
+  "about": "A device 12 seconds after power-on. Its clock has never been set, so clock is null. The only item is the boot event.",
+  "request": {
+    "body": {
+      "protocol": 1,
+      "device": "LM-001",
+      "boot": "7f3a9c12",
+      "uptime": 12,
+      "clock": null,
+      "firmware": "0.3.0",
+      "health": {
+        "wifi_rssi": -58,
+        "dropped": 0,
+        "reset_reason": "power_on"
+      },
+      "signals": [],
+      "events": [
+        {
+          "seq": 1,
+          "type": "boot",
+          "at": 0
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "protocol": 1,
+      "ack": 1,
+      "time": 1801490646,
+      "settings": {
+        "version": 3,
+        "checkin_every": 60
+      },
+      "update": null
+    }
+  }
+}

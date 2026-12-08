@@ -1,0 +1,99 @@
+{
+  "about": "The device's key was turned off on the server. Nothing is stored. The device keeps its items and keeps checking in at the normal pace.",
+  "request": {
+    "body": {
+      "protocol": 1,
+      "device": "LM-001",
+      "boot": "7f3a9c12",
+      "uptime": 4092,
+      "clock": 1801494725,
+      "firmware": "0.3.0",
+      "health": {
+        "wifi_rssi": -61,
+        "dropped": 0,
+        "reset_reason": "power_on"
+      },
+      "signals": [
+        {
+          "seq": 69,
+          "name": "motion",
+          "kind": "vibration",
+          "unit": "g",
+          "stat": "rms",
+          "every": 1,
+          "start": 4032,
+          "values": [
+            0.289,
+            0.324,
+            0.31,
+            0.311,
+            0.308,
+            0.277,
+            0.308,
+            0.309,
+            0.351,
+            0.33,
+            0.338,
+            0.327,
+            0.334,
+            0.305,
+            0.269,
+            0.257,
+            0.319,
+            0.342,
+            0.296,
+            0.241,
+            0.337,
+            0.288,
+            0.285,
+            0.226,
+            0.291,
+            0.324,
+            0.279,
+            0.27,
+            0.312,
+            0.223,
+            0.291,
+            0.352,
+            0.317,
+            0.276,
+            0.316,
+            0.305,
+            0.249,
+            0.249,
+            0.344,
+            0.258,
+            0.23,
+            0.336,
+            0.293,
+            0.272,
+            0.292,
+            0.323,
+            0.244,
+            0.311,
+            0.32,
+            0.334,
+            0.258,
+            0.305,
+            0.252,
+            0.299,
+            0.244,
+            0.331,
+            0.341,
+            0.266,
+            0.251,
+            0.355
+          ]
+        }
+      ],
+      "events": []
+    }
+  },
+  "response": {
+    "status": 403,
+    "body": {
+      "error": "key_off",
+      "message": "This device's key is turned off."
+    }
+  }
+}
