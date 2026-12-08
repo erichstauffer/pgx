@@ -1,8 +1,6 @@
 # PGX, the Physical Goods Exchange, version 1
 
-Version 1, accepted December 8, 2026. Claude drafted it on December 5, and Erich accepted every choice in the table at the end. Both servers speak it: the Laundry Monitor app (laundry.physical-goods.com) and Home OS (home.physical-goods.com). No board does yet. Once a device ships speaking version 1, changes follow section 10.
-
-PGX is the device protocol of Physical Goods. Until December 8 it was "the Physical Goods device protocol", `DEVICE-PROTOCOL.md` in the physical-goods repository.
+Version 1, accepted December 8, 2026. Claude drafted it on December 5, and Erich accepted every choice in the table at the end. Both servers speak it: the Laundry Monitor app (laundry.physical-goods.com) and Home OS (home.physical-goods.com). No board does yet. Once a device ships speaking version 1, changes follow section 10. PGX is the device protocol of Physical Goods, kept in its own private repository, [erichstauffer/pgx](https://github.com/erichstauffer/pgx). Until December 8 it was "the Physical Goods device protocol", `DEVICE-PROTOCOL.md` in the physical-goods repository.
 
 **A device checks in over HTTPS on a timer. One request carries who it is, how it is, what its sensors read and what happened. One answer carries what the server has stored, the time, the device's settings and any firmware update. That one exchange is the whole protocol.**
 
@@ -325,11 +323,10 @@ Everything the [software stack plan](https://github.com/erichstauffer/physical-g
 | The key stored as a hash, and one board turned off alone | Section 13 |
 | Events with an ID, device, machine, type, timestamp, sequence number and optional expiry | Section 3. The ID is built by the server, and the machine is mapped by the server. |
 
-One thing differs from the stack plan, for stage B to settle:
+Two things differed from the stack plan. The first is for stage B to settle. The second was settled on December 8, 2026, when the stack plan was reworded to match:
 
 - **The event's machine is gone.** The server maps a device to what it watches.
-
-Sequence numbers are on items, not on the request: a request that is resent with one more minute added would otherwise look new. The stack plan said "a sequence number" until December 8, when it was reworded to match.
+- **Sequence numbers are on items, not on the request.** A request that is resent with one more minute added would otherwise look new.
 
 ## Appendix B. A check on paper against other sensors
 
@@ -374,9 +371,7 @@ It fits, as events alone or with a slow `last` signal beside them.
 
 **What it doesn't cover:** a battery device that sleeps for hours, and anything that makes more data than summaries.
 
-## Choices made in version 1
-
-Erich accepted each of these on December 8, 2026.
+## Choices made in version 1, accepted December 8, 2026
 
 | Choice | Why | The other way |
 |---|---|---|
