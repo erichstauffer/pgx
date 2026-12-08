@@ -6,7 +6,8 @@ Erich OS is authoritative. Keep tasks out of repository files and GitHub Issues.
 
 ## Rules
 
-- **The spec changes here first.** A change to PGX goes into `PGX.md` and `v1/examples/`, then into its Google Doc in the same piece of work, then into each server. The servers' `web/test/fixtures/protocol-v1/` folders are copies.
+- **Only a standard.** This repository holds the spec and its example exchanges, never code, a server or a library. Implementations live in each app's repository. [ECOSYSTEM.md](https://github.com/erichstauffer/physical-goods/blob/main/ECOSYSTEM.md) in Physical Goods says what each part is for.
+- **The spec changes here first.** A change to PGX goes into `PGX.md` and `v1/examples/`, then into its Google Doc in the same piece of work, then into each app that implements it. Each app's `web/test/fixtures/protocol-v1/` folder is a copy.
 - **Versions follow PGX.md, section 10.** Within version 1, only add: a new optional field, kind, event type, health key or error code. Anything else is version 2, with its own address.
 - **Nothing here says washer, laundry or home.** Device-specific signals and settings belong to the device's own repository.
 - **No keys in examples.** A real key (`pgd1_…`) never goes into this repository.
