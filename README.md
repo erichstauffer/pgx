@@ -4,9 +4,12 @@ PGX is the standard Physical Goods devices use to talk to the apps they report t
 
 Version 1 was accepted on December 8, 2026. **PGX is only a standard:** a written spec and example exchanges. It has no code, no server and no library; each app implements it. The Laundry Monitor app and Home OS each implement it, at `POST /api/device/v1/checkin`. No board speaks it yet: the laundry boards' firmware will be the first.
 
+It is free to use: the spec and its examples are licensed under [CC BY 4.0](LICENSE). Credit it as "PGX, the Physical Goods Exchange, by Physical Goods", with a link to https://physical-goods.com/pgx/, where it is also published as a web page.
+
 | File | Contents |
 |---|---|
 | [PGX.md](PGX.md) | The spec, version 1 |
+| [LICENSE](LICENSE) | CC BY 4.0, and how to credit it |
 | [`v1/examples/`](v1/examples/) | Seven example exchanges, each a request and the answer it should get (PGX.md, section 12). No file holds a key |
 
 ## Where it is used
